@@ -15,6 +15,7 @@
 | 📦 | **5 official SDKs** | JavaScript, Python, Go, Rust, PHP |
 | 💻 | **[Terminal CLI](https://github.com/TCG-Price-Lookup/tcglookup-cli)** | Live prices in your shell |
 | 🧪 | **[8 code examples](https://github.com/TCG-Price-Lookup/tcg-api-examples)** | Runnable samples in JS, Python, Go, Rust, PHP, Ruby, Java, C# |
+| 🤖 | **[Discord bot](https://github.com/TCG-Price-Lookup/tcg-discord-bot)** | Self-hosted slash-command bot for any Discord server |
 | 📚 | **[awesome-tcg](https://github.com/TCG-Price-Lookup/awesome-tcg)** | The complete ecosystem index |
 
 ## Official SDKs
